@@ -1,0 +1,282 @@
+{
+  "@@locale": "en",
+  "appName": "Basket Run",
+  "appTagline": "Fresh groceries, right on schedule",
+  "navShop": "Shop",
+  "navLists": "Lists",
+  "navBasket": "Basket",
+  "navOrders": "Orders",
+  "navProfile": "Profile",
+  "actionRetry": "Try Again",
+  "actionCancel": "Cancel",
+  "actionConfirm": "Confirm",
+  "actionContinue": "Continue",
+  "actionSkip": "Skip",
+  "actionDone": "Done",
+  "actionSave": "Save",
+  "actionEdit": "Edit",
+  "actionDelete": "Delete",
+  "errorGeneric": "Something went wrong. Please try again.",
+  "errorCache": "Unable to read local data. Please try again.",
+  "errorValidation": "Please check your input and try again.",
+  "emptyDefaultTitle": "Nothing here yet",
+  "emptyDefaultSubtitle": "Items you add will show up here.",
+  "comingSoonTitle": "Coming in next milestone",
+  "comingSoonSubtitle": "Core foundation is ready. Feature screens are being wired up next.",
+
+  "onboardingSlide1Badge": "Scheduled Slots",
+  "onboardingSlide1Title": "Fresh groceries, right on your schedule",
+  "onboardingSlide1Desc": "Pick a guaranteed 2-hour delivery window that fits your day—never wait around.",
+  "onboardingSlide2Badge": "Barcode Scan",
+  "onboardingSlide2Title": "Scan anything in your pantry",
+  "onboardingSlide2Desc": "Point your camera at any barcode to find exact items and restock in seconds.",
+  "onboardingSlide3Badge": "Offline Basket",
+  "onboardingSlide3Title": "Build lists anywhere, even offline",
+  "onboardingSlide3Desc": "Your basket and reusable lists stay saved locally and ready whenever you are.",
+  "onboardingGetStarted": "Get Started",
+  "onboardingExploreDemo": "Continue as Guest",
+
+  "loginTitle": "Welcome to Basket Run",
+  "loginSubtitle": "Enter your mobile number to sign in or create an account with a one-time code.",
+  "loginPhoneLabel": "Phone Number",
+  "loginPhoneHint": "(415) 890-4421",
+  "loginSmsHelper": "We’ll send a 6-digit SMS verification code to confirm your number.",
+  "loginSendOtp": "Send Verification Code",
+  "loginOrContinue": "or continue with",
+  "loginDemoMode": "Continue as Guest",
+  "loginTerms": "By continuing, you agree to Basket Run’s Terms & Privacy Policy.",
+
+  "otpTitle": "Verify Phone",
+  "otpHeading": "Enter 6-digit code",
+  "otpSentTo": "Sent via SMS to {phone}",
+  "@otpSentTo": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "otpCodeLabel": "6-Digit Code",
+  "otpCodeHint": "123456",
+  "otpVerifyCta": "Verify & Continue",
+  "otpResendPrompt": "Didn’t receive it?",
+  "otpResendAction": "Resend code",
+  "otpResentSnack": "Verification code resent.",
+
+  "addressBookTitle": "Address Book",
+  "addressBookBanner": "Delivering fresh within your neighborhood",
+  "addressDefaultBadge": "Default",
+  "addressSetDefault": "Set default",
+  "addressAddNew": "Add New Delivery Address",
+  "addressEditTitle": "Edit Address",
+  "addressNewTitle": "New Delivery Address",
+  "addressLabelField": "Label (e.g. Home, Office)",
+  "addressStreetField": "Street Address & Apt",
+  "addressCityField": "City, State & ZIP",
+  "addressNotesField": "Delivery Instructions (optional)",
+  "addressMakeDefault": "Set as default delivery address",
+  "addressEmptyTitle": "No saved addresses",
+  "addressEmptySubtitle": "Add a home or office address to schedule your first grocery delivery.",
+  "addressDeleteTitle": "Delete address?",
+  "addressDeleteMessage": "This delivery address will be removed from your address book.",
+
+  "shopDeliverTo": "Deliver to",
+  "shopNextSlotShort": "Today, 4:00 – 6:00 PM",
+  "shopSlotsPill": "Slots",
+  "shopSearchHint": "Search fruits, milk, bread...",
+  "shopBannerBadge": "Free delivery over $35",
+  "shopBannerTitle": "Reserve your evening slot",
+  "shopBannerSubtitle": "Next window: Today 4–6 PM · 2 slots left",
+  "shopByCategory": "Shop by Category",
+  "shopSeeAll": "See all",
+  "shopFreshPicks": "Fresh Picks",
+  "shopUpdatedToday": "Updated today",
+  "stockInStock": "In Stock",
+  "stockLowStock": "Only {count} left",
+  "@stockLowStock": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stockOutOfStock": "Out of Stock",
+  "stockNotifyMe": "Notify",
+  "searchTitle": "Search Groceries",
+  "searchFilterInStock": "In Stock",
+  "searchFilterOrganic": "Organic",
+  "searchFilterUnderFive": "Under $5",
+  "searchEmptyTitle": "No matching groceries",
+  "searchEmptySubtitle": "Try a different keyword or clear your active filters.",
+  "productDetailsTitle": "Product Details",
+  "productSelectUnit": "Select Unit / Weight",
+  "productIfOutOfStock": "If out of stock",
+  "productSubSimilar": "Similar brand",
+  "productSubRefund": "Same item only (Refund)",
+  "productSubCall": "Call me first",
+  "productAddToBasket": "Add to Basket · {price}",
+  "@productAddToBasket": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "productAddedSnack": "Added {name} to basket",
+  "@productAddedSnack": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "barcodeTitle": "Scan Product Barcode",
+  "barcodeHint": "Align barcode inside the frame or pick a sample item below",
+  "barcodeManualLabel": "Enter barcode manually",
+  "barcodeLookupCta": "Look Up",
+  "barcodeDemoSamples": "Quick Sample Barcodes",
+  "barcodeMatchFound": "Product Match Found",
+  "barcodeViewDetails": "View Details",
+  "barcodeScanAnother": "Scan Another",
+
+  "cartTitle": "Your Basket",
+  "cartOfflineBadge": "Saved Offline",
+  "cartEmptyTitle": "Your basket is empty",
+  "cartEmptySubtitle": "Browse fresh produce, scan a pantry barcode, or reorder from a past grocery run.",
+  "cartStartShopping": "Start Shopping",
+  "cartFreeDeliveryUnlocked": "Free delivery unlocked!",
+  "cartAddForFreeDelivery": "Add {amount} for FREE delivery",
+  "@cartAddForFreeDelivery": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartMinOrderMet": "Minimum order ($15.00) met ✓",
+  "cartMinOrderRemaining": "Add {amount} more to meet the $15.00 minimum",
+  "@cartMinOrderRemaining": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartSubtotal": "Subtotal",
+  "cartChooseSlotCta": "Choose Delivery Slot",
+
+  "slotPickerTitle": "Delivery Slot",
+  "slotPickerStep": "Step 1 of 2",
+  "slotSelectWindow": "Select 2-hour delivery window",
+  "slotStatusAvailable": "Available",
+  "slotStatusLimited": "{count} slots left",
+  "@slotStatusLimited": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "slotStatusFull": "Full",
+  "slotStatusPeak": "Peak window",
+  "slotFeeFree": "FREE",
+  "slotConfirmCta": "Confirm Slot & Review Order",
+
+  "checkoutTitle": "Checkout",
+  "checkoutStep": "Step 2 of 2",
+  "checkoutPaymentTitle": "Payment Method",
+  "checkoutMockBadge": "Saved",
+  "checkoutSummaryTitle": "Order Summary",
+  "checkoutItemsSubtotal": "Items Subtotal ({count})",
+  "@checkoutItemsSubtotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkoutDeliveryFee": "Delivery Fee",
+  "checkoutTotal": "Total",
+  "checkoutPlaceOrder": "Place Order · {total}",
+  "@checkoutPlaceOrder": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutOrderPlacedSnack": "Order placed! Tracking your fresh basket now.",
+
+  "listsTitle": "Lists & Reorder",
+  "listsNewButton": "New List",
+  "listsNewTitle": "Create Shopping List",
+  "listsNameLabel": "List Name",
+  "listsNameHint": "e.g. Smoothie Pack",
+  "listsSectionReusable": "REUSABLE LISTS",
+  "listsAddAll": "Add All",
+  "listsAddAllWithPrice": "Add All to Basket · {price}",
+  "@listsAddAllWithPrice": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "listsAddedToBasketSnack": "Added {count} items to your basket",
+  "@listsAddedToBasketSnack": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "listsEmptyTitle": "No shopping lists yet",
+  "listsEmptySubtitle": "Create reusable lists for weekly essentials or brunch runs.",
+  "listsSubHint": "Tap any substitution rule to customize what your shopper does if an item is out of stock.",
+  "listsReorderBannerTitle": "One-Tap Reorder from Past Orders",
+  "listsReorderBannerSubtitle": "Jump to your order history to refill your basket in a single tap.",
+  "listsGoToPastOrders": "View Past Orders",
+
+  "ordersTitle": "Orders & Tracking",
+  "ordersEmptyTitle": "No orders yet",
+  "ordersEmptySubtitle": "Your active grocery deliveries and past order history will appear here.",
+  "ordersHistoryHeader": "ORDER HISTORY",
+  "ordersReorderCta": "Reorder",
+  "ordersSimulateNextStep": "Next Step",
+  "ordersAskSupportBot": "Support Bot",
+  "orderStepPlaced": "Order Placed",
+  "orderStepConfirmed": "Confirmed by Store",
+  "orderStepPacking": "Packing Fresh Items",
+  "orderStepOutForDelivery": "Out for Delivery",
+  "orderStepDelivered": "Delivered",
+
+  "supportHubTitle": "Help & Support",
+  "supportBotName": "Basket Buddy Bot",
+  "supportBotTagline": "Instant help with orders, slots & refunds",
+  "supportStartChat": "Start Support Chat",
+  "supportQuickTopics": "QUICK TOPICS",
+  "supportTopicSlot": "Reschedule Slot",
+  "supportTopicSlotSub": "Change 2-hr window",
+  "supportTopicMissing": "Missing Item",
+  "supportTopicMissingSub": "Instant credit / refund",
+  "supportTopicSubs": "Substitutions",
+  "supportTopicSubsSub": "Edit item rules",
+  "supportTopicHuman": "Human Agent",
+  "supportTopicHumanSub": "Escalate a ticket",
+  "supportInputHint": "Ask Basket Buddy anything...",
+
+  "profileTitle": "Profile & Settings",
+  "profileEditTitle": "Edit Profile",
+  "profileNameLabel": "Full Name",
+  "profileEmailLabel": "Email (optional)",
+  "profileUpdatedSnack": "Profile updated",
+  "profileAppearance": "Appearance",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "System",
+  "profileNotifications": "Slot & Order Alerts",
+  "profileNotificationsSub": "Delivery window & packing updates",
+  "profileSignOutTitle": "Sign out?",
+  "profileSignOutMessage": "You can sign back in anytime with your phone number.",
+  "profileSignOutCta": "Sign Out"
+}
